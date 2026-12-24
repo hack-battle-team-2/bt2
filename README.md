@@ -1,0 +1,41 @@
+# Hack Battle Teams 2 (BT2) — Official Launcher
+
+Kho lưu trữ chính thức bộ công cụ **Battle Teams 2 (BT2)** gồm 2 phiên bản tách biệt theo nhu cầu sử dụng:
+
+- **ESP / Wall / Skeleton** ([`BT2_ESP/BT2ESPLauncher.exe`](./BT2_ESP/BT2ESPLauncher.exe))
+- **AimBody -> Head & Sniper Snap** ([`BT2_AIMBODY/BT2AimLauncher.exe`](./BT2_AIMBODY/BT2AimLauncher.exe))
+
+---
+
+## Danh sách phiên bản
+
+| Phiên bản | Thư mục | File chạy | Tài liệu |
+|---|---|---|---|
+| **BT2 ESP (v2.0.1)** | [`BT2_ESP/`](./BT2_ESP/) | [`BT2ESPLauncher.exe`](./BT2_ESP/BT2ESPLauncher.exe) | [`BT2_ESP/readme.txt`](./BT2_ESP/readme.txt) |
+| **BT2 AimBody (v2.0.1)** | [`BT2_AIMBODY/`](./BT2_AIMBODY/) | [`BT2AimLauncher.exe`](./BT2_AIMBODY/BT2AimLauncher.exe) | [`BT2_AIMBODY/readme.txt`](./BT2_AIMBODY/readme.txt) |
+
+---
+
+## Tính năng chính
+
+### 1. BT2 ESP (`BT2_ESP/BT2ESPLauncher.exe`)
+- Hiển thị khung 2D (`Box`), đường kẻ (`Snapline`), khung xương (`Skeleton`), thanh máu (`HP`) và phân biệt đồng đội/đối thủ.
+- Tự động cập nhật từ server khi mở launcher.
+- Phím tắt nhanh trong game: `[9]` / `[Insert]` bật tắt, `[8]` reload, `[F1]`–`[F4]` bật tắt từng thành phần.
+
+### 2. BT2 AimBody (`BT2_AIMBODY/BT2AimLauncher.exe`)
+- Hỗ trợ khóa thân và kéo nhẹ lên đầu theo độ trễ tùy chỉnh (`0.00s – 0.50s`), kèm vòng FOV có thể phóng to/thu nhỏ trực tiếp.
+- Bảng điều chỉnh trực quan đồng bộ real-time với game:
+  - Thanh kéo FOV (`25 – 450 px`), Độ mạnh (`1 – 100%`), Hệ số lực kéo (`0.2x – 3.0x`)
+  - 4 Preset nhanh: `Nhẹ 30%`, `Vừa 60%`, `Mạnh 85%`, `MAX Sniper`
+  - Tùy chọn phím giữ (`LMB`, `RMB`, `Left Alt`, `LMB/RMB`, `Auto FOV`)
+- Phím tắt trong game: `[9]` / `[Insert]` bật tắt, `[8]` reload, `[PageUp]`/`[PageDown]` chỉnh cỡ vòng FOV, `[F5]`–`[F7]` chuyển nhanh chế độ.
+
+---
+
+## Hướng dẫn nhanh
+
+1. Tải file `.exe` tương ứng trong thư mục [`BT2_ESP`](./BT2_ESP/) hoặc [`BT2_AIMBODY`](./BT2_AIMBODY/) (hoặc bấm `Code` -> `Download ZIP` toàn bộ repo).
+2. Mở game **Battle Teams 2** trước.
+3. Chạy launcher bằng quyền **Administrator**, bấm nút khởi động và nhập **Key** kích hoạt (gói `12h` / `1 ngày` / `30 ngày`).
+4. Xem chi tiết từng bản tại [`BT2_ESP/readme.txt`](./BT2_ESP/readme.txt) và [`BT2_AIMBODY/readme.txt`](./BT2_AIMBODY/readme.txt).
