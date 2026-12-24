@@ -7,6 +7,19 @@ Kho lưu trữ chính thức bộ công cụ **Battle Teams 2 (BT2)** gồm 2 ph
 
 ---
 
+## Mua Key & Test Free
+
+- **Liên hệ mua key (IB dép lào / Zalo):** `0338882641`
+- **Hỗ trợ test hack free 45 phút** trước khi mua (IB Zalo `0338882641` để nhận key test).
+
+| Gói Key | Giá |
+|---|---|
+| **12h** | **25k** |
+| **1 day** | **40k** |
+| **30 day** | **179k** |
+
+---
+
 ## Danh sách phiên bản
 
 | Phiên bản | Thư mục | File chạy | Tài liệu |
@@ -37,5 +50,5 @@ Kho lưu trữ chính thức bộ công cụ **Battle Teams 2 (BT2)** gồm 2 ph
 
 1. Tải file `.exe` tương ứng trong thư mục [`BT2_ESP`](./BT2_ESP/) hoặc [`BT2_AIMBODY`](./BT2_AIMBODY/) (hoặc bấm `Code` -> `Download ZIP` toàn bộ repo).
 2. Mở game **Battle Teams 2** trước.
-3. Chạy launcher bằng quyền **Administrator**, bấm nút khởi động và nhập **Key** kích hoạt (gói `12h` / `1 ngày` / `30 ngày`).
+3. Chạy launcher bằng quyền **Administrator**, bấm nút khởi động và nhập **Key** kích hoạt (IB dép lào `0338882641` để nhận key test free 45p hoặc mua gói).
 4. Xem chi tiết từng bản tại [`BT2_ESP/readme.txt`](./BT2_ESP/readme.txt) và [`BT2_AIMBODY/readme.txt`](./BT2_AIMBODY/readme.txt).
