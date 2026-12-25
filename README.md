@@ -1,16 +1,23 @@
-# Hack Battle Teams 2 (BT2) — Official Launcher
+# Hack Battle Team 2 (BT2 / Truy Kích PC) — Official Launcher
 
-Kho lưu trữ chính thức bộ công cụ **Battle Teams 2 (BT2)** gồm 2 phiên bản tách biệt theo nhu cầu sử dụng:
+Kho lưu trữ chính thức bộ công cụ **Battle Teams 2 (Truy Kích PC)** gồm 2 phiên bản tách biệt theo nhu cầu sử dụng:
+
+- **Trang chủ chính thức & Tải nhanh (.zip):** [Hack Battle Team 2 Official Site](https://hack-battle-team-2.github.io/)
+- **Mua Key tự động 24/7 (VietQR MB Bank):** [Trang Tài khoản & Mua Key](https://hack-battle-team-2.github.io/tai-khoan.html)
+- **Chi tiết & Tải riêng:** [BT2 AimBody](https://hack-battle-team-2.github.io/bt2-aimbody.html) • [BT2 ESP](https://hack-battle-team-2.github.io/bt2-esp.html) • [Hack Truy Kích PC](https://hack-battle-team-2.github.io/hack-truy-kich-pc.html)
+- **Hướng dẫn cài đặt & sửa lỗi:** [Xem Hướng dẫn chi tiết](https://hack-battle-team-2.github.io/huong-dan.html)
+
+---
 
 - **ESP / Wall / Skeleton** ([`BT2_ESP/BT2ESPLauncher.exe`](./BT2_ESP/BT2ESPLauncher.exe))
 - **AimBody -> Head & Sniper Snap** ([`BT2_AIMBODY/BT2AimLauncher.exe`](./BT2_AIMBODY/BT2AimLauncher.exe))
 
 ---
 
-## Mua Key & Test Free
+## Mua Key Tự Động & Test Free
 
-- **Liên hệ mua key (IB dép lào / Zalo):** `0338882641`
-- **Hỗ trợ test hack free 45 phút** trước khi mua (IB Zalo `0338882641` để nhận key test).
+- **Mua key tự động nhận ngay 24/7:** Đăng ký tại [hack-battle-team-2.github.io/tai-khoan.html](https://hack-battle-team-2.github.io/tai-khoan.html)
+- **Liên hệ mua key / nhận test free 45 phút (IB dép lào / Zalo):** `0338882641`
 
 | Gói Key | Giá |
 |---|---|
